@@ -1,0 +1,3 @@
+[Documento de Visão.pdf](https://github.com/RaulSimioni/NPI-CUBO/files/11566752/Documento.de.Visao.pdf)
+
+O Documento de Visão é um documento essencial no projeto. Ele descreve a visão geral do produto ou projeto, fornecendo uma visão clara e concisa dos objetivos, propósito, benefícios esperados e um alinhamento entre os stakeholders e a equipe de desenvolvimento, estabelecendo uma compreensão comum dos objetivos e requisitos do projeto.
