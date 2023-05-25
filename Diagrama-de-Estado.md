@@ -1,0 +1,3 @@
+<img width="1610" alt="Diagrama de estado" src="https://github.com/RaulSimioni/NPI-CUBO/assets/89052048/d9c999c3-8468-4f10-98fc-cf46736bb3ee">
+
+O diagrama de estado, também conhecido como diagrama de máquina de estados, é uma ferramenta de modelagem comportamental que descreve os diferentes estados que um objeto ou sistema pode assumir durante sua vida e as transições entre esses estados. Ele é especialmente útil para representar o comportamento dinâmico de sistemas complexos.
