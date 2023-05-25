@@ -1,0 +1,3 @@
+[Especificacao de Caso de Uso.pdf](https://github.com/RaulSimioni/NPI-CUBO/files/11566851/Especificacao.de.Caso.de.Uso.pdf)
+
+A especificação do caso de uso é um documento que descreve em detalhes as interações entre os atores (usuários ou sistemas externos) e o sistema em um determinado cenário de uso. Ela é usada para capturar os requisitos funcionais de um sistema e definir como o sistema deve se comportar em resposta às ações dos atores.
