@@ -2,5 +2,5 @@
 
 Um caso de uso é basicamente uma descrição de como as pessoas interagem com um sistema para realizar uma determinada tarefa.
 
-Este será nosso caso de uso que usaremos ao longo do projeto, iremos se basear nele como um mapa para nos orientarmos cada passo do processo do sistema
+Este será nosso caso de uso que usaremos ao longo do projeto, iremos se basear nele como um mapa para nos orientarmos cada passo do sistema
 
